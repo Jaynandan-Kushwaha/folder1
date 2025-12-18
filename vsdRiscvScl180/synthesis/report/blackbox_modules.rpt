@@ -1,0 +1,22 @@
+========================================
+Blackbox Modules Report
+========================================
+
+Date: Thu Dec 18 11:33:10 2025
+Design: vsdcaravel
+
+----------------------------------------
+Module: RAM128
+----------------------------------------
+  Design Status: PRESENT (blackbox)
+  Instance Count: 0 (not instantiated)
+
+----------------------------------------
+Module: RAM256
+----------------------------------------
+  Design Status: PRESENT (blackbox)
+  Instance Count: 0 (not instantiated)
+
+========================================
+End of Blackbox Report
+========================================

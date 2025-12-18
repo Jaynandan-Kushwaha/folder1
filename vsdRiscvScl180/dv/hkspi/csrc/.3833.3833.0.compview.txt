@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1765805684.291854770, "rt":3.02, "ut":1.41, "st":0.17}}
+{"vcselab":{"timestamp_begin":1765805687.389236831, "rt":1.71, "ut":0.27, "st":0.05}}
+{"link":{"timestamp_begin":1765805689.146397771, "rt":0.23, "ut":0.14, "st":0.10}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1765805684.052343066}
+{"VCS_COMP_START_TIME": 1765805684.052343066}
+{"VCS_COMP_END_TIME": 1765805689.447889655}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all +incdir+../ +incdir+../../rtl +incdir+../../rtl/scl180_wrapper +incdir+/home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/iopad/cio250/6M1L/verilog/tsl18cio250/zero +define+FUNCTIONAL +define+SIM hkspi_tb.v -o simv"}
+{"vcs1": {"peak_mem": 385624}}
+{"vcselab": {"peak_mem": 241036}}

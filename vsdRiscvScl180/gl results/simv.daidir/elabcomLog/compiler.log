@@ -1,0 +1,9 @@
+*design* DebussyLib (btIdent Verdi_U-2023.03)
+Command arguments:  -lib  /home/jkushwaha/Downloads/vsdRiscvScl180/gls/simv.daidir/work  -saveLevel  -elab  /home/jkushwaha/Downloads/vsdRiscvScl180/gls/simv.daidir/kdb  -simflow  -simdir  /home/jkushwaha/Downloads/vsdRiscvScl180/gls/simv.daidir/kdb_libs  -topfile  /home/jkushwaha/Downloads/vsdRiscvScl180/gls/simv.daidir/.elabcomTopFile  -ssv  -ssy  -Lf  work  +disable_message+C00380+C00381  +disable_message+C00388+C00389  -SNPS_ELABCOM  -saveElab 
+
+*Warning* illegal inout port on instance 'padframe' port 'vssa1'
+"..//synthesis/output/vsdcaravel_synthesis.v", 44437: 
+
+*Warning* illegal inout port on instance 'chip_core' port 'vssa1'
+"..//synthesis/output/vsdcaravel_synthesis.v", 44467: 
+Total	0 error(s),   2 warning(s)

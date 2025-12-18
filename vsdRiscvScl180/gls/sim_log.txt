@@ -1,0 +1,19 @@
+Notice: timing checks disabled with +notimingcheck at compile-time
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 16 16:26 2025
+[SCL] 12/16/2025 16:26:07 Checking status for feature VCS-BASE-RUNTIME
+[SCL] 12/16/2025 16:26:07 PID:32297 Client:nanodc.iitgn.ac.in Server:27020@c2s.cdacb.in Checkout succeeded VCS-BASE-RUNTIME 2023.03 from VCS-Base-Runtime-Pkg
+Reading hkspi.hex
+hkspi.hex loaded into memory
+Memory 5 bytes = 0x93 0x00 0x00 0x00 0x93
+Read data = 0xxx (should be 0x11)
+Read register 0 = 0xxx (should be 0x00)
+Monitor: Test HK SPI (GL) Failed
+$finish called from file "hkspi_tb.v", line 191.
+$finish at simulation time             22560000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 22560000 ps
+CPU Time:      0.250 seconds;       Data structure size:   4.8Mb
+Tue Dec 16 16:26:07 2025
+[SCL] 12/16/2025 16:26:07 PID:32297 Client:nanodc.iitgn.ac.in checkin (null) 

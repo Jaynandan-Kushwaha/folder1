@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1765789604.271431705, "rt":11.04, "ut":9.34, "st":0.70}}
+{"vcselab":{"timestamp_begin":1765789615.383778490, "rt":2.04, "ut":0.60, "st":0.05}}
+{"link":{"timestamp_begin":1765789617.457849796, "rt":0.21, "ut":0.12, "st":0.10}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1765789603.390014127}
+{"VCS_COMP_START_TIME": 1765789603.390014127}
+{"VCS_COMP_END_TIME": 1765789617.765481611}
+{"VCS_USER_OPTIONS": "-full64 -debug_access+all +define+FUNCTIONAL +define+SIM +define+USE_POWER_PINS +define+GL -timescale=1ns/1ps +v2k -sverilog -lca -kdb +incdir+../ +incdir+..//synthesis/output +incdir+../gls +incdir+..//gl +incdir+..//rtl +incdir+../rtl/scl180_wrapper +incdir+/home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/iopad/cio250/4M1L/verilog/tsl18cio250/zero +incdir+/home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model -y ../rtl/scl180_wrapper +libext+.v+.sv -y ..//gl +libext+.v+.sv -y /home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/iopad/cio250/4M1L/verilog/tsl18cio250/zero +libext+.v+.sv -y /home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model +libext+.v+.sv ..//rtl/VexRiscv_MinDebugCache.v ..//gl/defines.v hkspi_tb.v -l vcs_compile.log -o simv"}
+{"vcs1": {"peak_mem": 519016}}
+{"vcselab": {"peak_mem": 258500}}

@@ -1,0 +1,6 @@
+{"vcs1":{"timestamp_begin":1765882814.751335995, "rt":1.74, "ut":0.26, "st":0.04}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1765882814.409737698}
+{"VCS_COMP_START_TIME": 1765882814.409737698}
+{"VCS_COMP_END_TIME": 1765882816.553876572}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ps -debug_access+all +define+FUNCTIONAL+SIM+GL+USE_POWER_PINS+NO_TIMING +notimingchecks ../synthesis/output/vsdcaravel_synthesis.v hkspi_tb.v +incdir+../synthesis/output +incdir+../gl +incdir+../gls +incdir+/home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/iopad/cio250/4M1L/verilog/tsl18cio250/zero +incdir+/home/Synopsys/pdk/SCL_PDK_3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model -o simv"}
+{"vcs1": {"peak_mem": 354452}}
